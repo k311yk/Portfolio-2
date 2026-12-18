@@ -7,24 +7,30 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header id="topbar"><nav id="topnav"></nav></header>
+<div class="layout">
 
-<!-- HOME -->
-<main id="home" class="view">
-  <img id="homeImg" src="images/home.jpg" alt="">
-  <h1 id="homeTitle">Hyoeun Kelly Kang</h1>
-</main>
+  <!-- COLUMN 1 — name, bio, index -->
+  <aside class="col col-about">
+    <h1 class="label" id="siteName"></h1>
+    <p class="role-line" id="siteRole"></p>
+    <div class="bio" id="bio"></div>
 
-<!-- PROJECT / ABOUT PAGES -->
-<div id="page" class="view split" hidden>
-  <aside id="side">
-    <a class="brand" href="#home"><span class="name">HYOEUN KELLY KANG</span><br>Researcher, Designer &amp; Producer</a>
-    <h2>Menu</h2>
-    <ul id="sideMenu"></ul>
-    <h2>Contact</h2>
-    <p id="sideContact"></p>
+    <h2 class="sub">Index</h2>
+    <ol class="index" id="index"></ol>
   </aside>
-  <section id="content"></section>
+
+  <!-- COLUMN 2 — numbered projects -->
+  <main class="col col-work">
+    <h2 class="label">Selected Work</h2>
+    <div id="projects"></div>
+  </main>
+
+  <!-- COLUMN 3 — contact -->
+  <aside class="col col-contact">
+    <h2 class="label">Contact</h2>
+    <ul class="contact" id="contact"></ul>
+  </aside>
+
 </div>
 <script src="script.js"></script>
 </body>
