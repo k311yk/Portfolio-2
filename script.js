@@ -45,15 +45,16 @@ const PROJECTS = [
     date: "2026",
     location: "",
     role: "Art Director, Creative Strategy, Set Designer",
-    team: {"Liz Carababas": "Photographer"}, 
-    cover: "agathus1.png",
-    images: ["campaign photo 1", "EC-Agathus-LilyClark-Fountain-72.jpg", "agathus1.png", "agathus2", "agathus3"],
+    team: { "Photographer": "Liz Carababas" },
+    cover: "EC-Agathus-LilyClark-Fountain-72.jpg",
+    // "campaign photo 1", "agathus1.png", "agathus2", "agathus3" are empty files on GitHub — re-upload them, then add them back here
+    images: ["EC-Agathus-LilyClark-Fountain-72.jpg"],
     description: [
       "As Artistic Director for Agathus Studios’ showroom, retail, and client projects, I developed an artist program that integrates contemporary art into the studio’s broader design practice. I curate and source artists and artworks for residential and commercial environments, develop artist collaborations and commissions, and shape the visual language of the showroom and its public-facing programming. My role spans artistic direction, creative strategy, graphic design, and creative production for the studio's showroom, retail shop, and architectural projects."
     ]
   },
   {
-    slug: "restorative environments",
+    slug: "restorative-environments",
     title: "Restorative Environments",
     type: ["Research"],
     date: "January - August 2024",
@@ -68,15 +69,15 @@ const PROJECTS = [
 ]
   },
   {
-    slug: "agathus-studios",
+    slug: "agathus-showroom",
     title: "Agathus Studios Showroom",
     client: "Agathus Studios",
     type: ["Design"],
     date: "2025 – 2026",
     location: "",
     role: "UI/UX Designer",
-    cover: "agathus1.png",
-    images: [""],
+    cover: "",            // add an image file name
+    images: [],
     description: [
       "As Artistic Director for Agathus Studios’ showroom, retail, and client projects, I developed an artist program that integrates contemporary art into the studio’s broader design practice. I curate and source artists and artworks for residential and commercial environments, develop artist collaborations and commissions, and shape the visual language of the showroom and its public-facing programming. My role spans artistic direction, creative strategy, graphic design, and creative production for the studio's showroom, retail shop, and architectural projects."
     ]
@@ -118,13 +119,17 @@ function setFilter(t) {
 
 /* ---------- views ---------- */
 const field = (k, v) => v ? `<dt>${k}</dt><dd>${v}</dd>` : "";
+// .mp4 / .webm / .mov play as silent looping video; anything else is an image
+const media = (src, alt, lazy = true) => /\.(mp4|webm|mov)$/i.test(src)
+  ? `<video src="${src}" autoplay muted loop playsinline preload="metadata" aria-label="${alt}"></video>`
+  : `<img src="${src}" alt="${alt}"${lazy ? ' loading="lazy"' : ""}>`;
 
 function renderIndex() {
   view.innerHTML = `
     <section class="grid" aria-label="Projects">
       ${PROJECTS.map(p => `
         <a class="tile" href="#/project/${p.slug}" data-types="${p.type.join("|")}">
-          <img src="${p.cover}" alt="${p.title}" loading="lazy">
+          ${p.cover ? media(p.cover, p.title) : `<span class="no-cover">${p.title}</span>`}
           <div class="over" aria-hidden="true">
             <h2>${p.title}</h2>
             <dl>
@@ -161,7 +166,7 @@ function renderProject(p) {
         ${PROJECTS.length > 1 ? `<nav class="pager"><a href="#/project/${prev.slug}">← ${prev.title}</a><a href="#/project/${next.slug}">${next.title} →</a></nav>` : ""}
       </aside>
       <div class="stack">
-        ${p.images.map((s, j) => `<img src="${s}" alt="${p.title} — image ${j + 1}" ${j ? 'loading="lazy"' : ""}>`).join("")}
+        ${p.images.filter(Boolean).map((s, j) => media(s, `${p.title} — image ${j + 1}`, j > 0)).join("")}
       </div>
     </article>`;
 }
