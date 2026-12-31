@@ -39,15 +39,15 @@ const PROJECTS = [
   },
   {
     slug: "agathus-studios",
-    title: "Agathus Studios",
-    client: "Agathus Studios | Living Archive Shop",
+    title: "Living Archive Shop",
+    client: "Living Archive Shop by Agathus Studios",
     type: ["Art Curation", "Creative Strategy", "Design"],
-    date: "2024 – 2026",
+    date: "2026",
     location: "",
     role: "Art Director, Creative Strategy, Set Designer",
     team: {"Liz Carababas": "Photographer"}, 
-    cover: "agathus1",
-    images: ["campaign photo 1", "EC-Agathus-LilyClark-Fountain-72.jpg", "agathus1", "agathus2", "agathus3"],
+    cover: "agathus1.png",
+    images: ["campaign photo 1", "EC-Agathus-LilyClark-Fountain-72.jpg", "agathus1.png", "agathus2", "agathus3"],
     description: [
       "As Artistic Director for Agathus Studios’ showroom, retail, and client projects, I developed an artist program that integrates contemporary art into the studio’s broader design practice. I curate and source artists and artworks for residential and commercial environments, develop artist collaborations and commissions, and shape the visual language of the showroom and its public-facing programming. My role spans artistic direction, creative strategy, graphic design, and creative production for the studio's showroom, retail shop, and architectural projects."
     ]
@@ -66,6 +66,20 @@ const PROJECTS = [
   "An interdisciplinary research project led by Dr. David Kirsh at UC San Diego, using virtual reality to study how architectural environments and multisensory design affect psychological and physiological stress, and whether natural materials like wood support recovery.",
   "As Research Assistant, I reviewed literature across architecture, environmental psychology, neuroscience, and biophilic design to inform the experimental framework, researching stress biomarkers, environmental variables, and 3D assets for immersive VR testing rooms. This culminated in a handbook synthesizing 150+ publications, which critically evaluates past study methods and translates their gaps into criteria for more rigorous VR experiments."
 ]
+  },
+  {
+    slug: "agathus-studios",
+    title: "Agathus Studios Showroom",
+    client: "Agathus Studios",
+    type: ["Design"],
+    date: "2025 – 2026",
+    location: "",
+    role: "UI/UX Designer",
+    cover: "agathus1.png",
+    images: [""],
+    description: [
+      "As Artistic Director for Agathus Studios’ showroom, retail, and client projects, I developed an artist program that integrates contemporary art into the studio’s broader design practice. I curate and source artists and artworks for residential and commercial environments, develop artist collaborations and commissions, and shape the visual language of the showroom and its public-facing programming. My role spans artistic direction, creative strategy, graphic design, and creative production for the studio's showroom, retail shop, and architectural projects."
+    ]
   },
 ];
 /* ================================================= */
