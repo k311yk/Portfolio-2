@@ -46,10 +46,9 @@ const PROJECTS = [
     location: "",
     role: "Art Director, Creative Strategy, Set Designer",
     team: { "Photographer": "Liz Carababas" },
-    cover: "HERO_IMAGE_2_FINAL_APPROVED_EDIT", "EC-Agathus-LilyClark-Fountain-72.jpg", "Extended background bench.png
-", "EC-Agathus-Gallery-091626-10.jpg",
-    // "campaign photo 1", "agathus1.png", "agathus2", "agathus3" are empty files on GitHub — re-upload them, then add them back here
-    images: ["EC-Agathus-LilyClark-Fountain-72.jpg"],
+    cover: "HERO_IMAGE_2_FINAL_APPROVED_EDIT",
+    images: ["HERO_IMAGE_2_FINAL_APPROVED_EDIT", "EC-Agathus-LilyClark-Fountain-72.jpg", "Extended background bench.png
+", "EC-Agathus-Gallery-091626-10.jpg"],
     description: [
       "As Artistic Director for Agathus Studios’ showroom, retail, and client projects, I developed an artist program that integrates contemporary art into the studio’s broader design practice. I curate and source artists and artworks for residential and commercial environments, develop artist collaborations and commissions, and shape the visual language of the showroom and its public-facing programming. My role spans artistic direction, creative strategy, graphic design, and creative production for the studio's showroom, retail shop, and architectural projects."
     ]
