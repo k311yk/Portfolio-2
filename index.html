@@ -7,31 +7,21 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="layout">
 
-  <!-- COLUMN 1 — name, bio, index -->
-  <aside class="col col-about">
-    <h1 class="label" id="siteName"></h1>
-    <p class="role-line" id="siteRole"></p>
-    <div class="bio" id="bio"></div>
+<header class="top">
+  <a class="name" href="#/" id="siteName"></a>
+  <nav class="nav">
+    <div class="filters" id="filters">
+      <button class="filter-toggle" id="filterToggle" aria-expanded="false" aria-controls="filterList">Filters [ + ]</button>
+      <ul class="filter-list" id="filterList"></ul>
+    </div>
+    <a href="#/" class="nav-index" id="navIndex">Index</a>
+    <a href="#/about" id="navAbout">About</a>
+  </nav>
+</header>
 
-    <h2 class="sub">Index</h2>
-    <ol class="index" id="index"></ol>
-  </aside>
+<main id="view"></main>
 
-  <!-- COLUMN 2 — numbered projects -->
-  <main class="col col-work">
-    <h2 class="label">Selected Work</h2>
-    <div id="projects"></div>
-  </main>
-
-  <!-- COLUMN 3 — contact -->
-  <aside class="col col-contact">
-    <h2 class="label">Contact</h2>
-    <ul class="contact" id="contact"></ul>
-  </aside>
-
-</div>
 <script src="script.js"></script>
 </body>
 </html>
