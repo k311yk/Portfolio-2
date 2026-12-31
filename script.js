@@ -46,7 +46,8 @@ const PROJECTS = [
     location: "",
     role: "Art Director, Creative Strategy, Set Designer",
     team: { "Photographer": "Liz Carababas" },
-    cover: "EC-Agathus-LilyClark-Fountain-72.jpg",
+    cover: "HERO_IMAGE_2_FINAL_APPROVED_EDIT", "EC-Agathus-LilyClark-Fountain-72.jpg", "Extended background bench.png
+", "EC-Agathus-Gallery-091626-10.jpg",
     // "campaign photo 1", "agathus1.png", "agathus2", "agathus3" are empty files on GitHub — re-upload them, then add them back here
     images: ["EC-Agathus-LilyClark-Fountain-72.jpg"],
     description: [
