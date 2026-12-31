@@ -30,7 +30,7 @@ const PROJECTS = [
     role: "Co-curator, Exhibition Designer, Programming Director, Producer, Graphic Designer",
     team: { "Collaborator": "Isabel Murphy" },
     cover: "ctrl_save2.png",
-    images: ["ctrl_save2.png", "ctrl_save_alice.png", "DSC00558.png", "DSC00787.png", "ctrl_save_romi.png", "ctrl_save_shuruq.png", "ctrl_save_devin.png", "DSC00923.png", "DSC00519.png"],
+    images: ["ctrl_save_devin.png", "ctrl_save2.png", "ctrl_save_alice.png", "DSC00558.png", "ctrl_save_romi.png", "ctrl_save_shuruq.png", "DSC00923.png", "DSC00519.png"],
     description: [
       "Ctrl+Save is an interdisciplinary group exhibition curated and produced by Kive Studio, bringing together eight artists working across installation, sculpture, moving image, performance, and interactive art. Exploring the intersections of perception, memory, and systems of control, the exhibition examines how technological and cultural systems shape what is recorded, reproduced, preserved, and made visible.",
       "As Co-Curator and Creative Producer, I led curatorial research and conceptual development, working closely with artists and collaborators to translate the exhibition's framework into a cohesive spatial and experiential environment. My role extended across exhibition design, spatial planning, creative direction, technical coordination, partnerships, and public programming, overseeing the project from initial research through installation and realization.",
@@ -44,7 +44,7 @@ const PROJECTS = [
     type: ["Art Curation", "Creative Strategy", "Design"],
     date: "2024 – 2026",
     location: "",
-    role: "Art & Creative Director, Graphic Designer, Producer",
+    role: "Art Director, Creative Strategy, Set Designer",
     team: {},
     cover: "agathus5.png",
     images: ["agathus5.png", "agathus4.png"],
