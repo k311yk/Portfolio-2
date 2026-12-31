@@ -45,7 +45,7 @@ const PROJECTS = [
     date: "2024 – 2026",
     location: "",
     role: "Art Director, Creative Strategy, Set Designer",
-    team: {},
+    team: {"Liz Carababas": "Photographer"}, 
     cover: "agathus1",
     images: ["campaign photo 1", "EC-Agathus-LilyClark-Fountain-72.jpg", "agathus1", "agathus2", "agathus3"],
     description: [
