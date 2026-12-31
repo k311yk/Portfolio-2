@@ -83,6 +83,20 @@ const PROJECTS = [
       "As Artistic Director for Agathus Studios’ showroom, retail, and client projects, I developed an artist program that integrates contemporary art into the studio’s broader design practice. I curate and source artists and artworks for residential and commercial environments, develop artist collaborations and commissions, and shape the visual language of the showroom and its public-facing programming. My role spans artistic direction, creative strategy, graphic design, and creative production for the studio's showroom, retail shop, and architectural projects."
     ]
   },
+  {
+    slug: "Embodied Frequencies",
+    title: "Embodied Frequencies: Group Exhibition",
+    client: "Kive Studio",
+    type: ["Art Curation", "Design"],
+    date: "August 2025",
+    location: "Echo Park, Los Angeles, CA",
+    role: "Co-curator, Program Director, Exhibition Designer, Producer",
+    cover: "",            // add an image file name
+    images: [],
+    description: [
+      "As Artistic Director for Agathus Studios’ showroom, retail, and client projects, I developed an artist program that integrates contemporary art into the studio’s broader design practice. I curate and source artists and artworks for residential and commercial environments, develop artist collaborations and commissions, and shape the visual language of the showroom and its public-facing programming. My role spans artistic direction, creative strategy, graphic design, and creative production for the studio's showroom, retail shop, and architectural projects."
+    ]
+  },
 ];
 /* ================================================= */
 
