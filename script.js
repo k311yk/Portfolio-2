@@ -60,8 +60,8 @@ const PROJECTS = [
     location: "UC San Diego, La Jolla",
     role: "Research Assistant",
     team: { "Principal Investigator": "Dr. David Kirsh" },
-    cover: "ctrl_save_devin.png",
-    images: [],
+    cover: "eye_tracking_li2021_web.mp4",
+    images: ["eye_tracking_li2021_web.mp4", "biophillic.png"],
     description: [
   "An interdisciplinary research project led by Dr. David Kirsh at UC San Diego, using virtual reality to study how architectural environments and multisensory design affect psychological and physiological stress, and whether natural materials like wood support recovery.",
   "As Research Assistant, I reviewed literature across architecture, environmental psychology, neuroscience, and biophilic design to inform the experimental framework, researching stress biomarkers, environmental variables, and 3D assets for immersive VR testing rooms. This culminated in a handbook synthesizing 150+ publications, which critically evaluates past study methods and translates their gaps into criteria for more rigorous VR experiments."
