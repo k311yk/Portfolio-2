@@ -40,7 +40,7 @@ const PROJECTS = [
   {
     slug: "agathus-studios",
     title: "Agathus Studios",
-    client: "Agathus Studios",
+    client: "Agathus Studios | Living Archive Shop",
     type: ["Art Curation", "Creative Strategy", "Design"],
     date: "2024 – 2026",
     location: "",
