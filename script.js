@@ -51,7 +51,22 @@ const PROJECTS = [
     description: [
       "As Artistic Director for Agathus Studios’ showroom, retail, and client projects, I developed an artist program that integrates contemporary art into the studio’s broader design practice. I curate and source artists and artworks for residential and commercial environments, develop artist collaborations and commissions, and shape the visual language of the showroom and its public-facing programming. My role spans artistic direction, creative strategy, graphic design, and creative production for the studio's showroom, retail shop, and architectural projects."
     ]
-  }
+  },
+  {
+    slug: "restorative environments",
+    title: "Restorative Environments",
+    type: ["Research"],
+    date: "January - August 2024",
+    location: "UC San Diego, La Jolla",
+    role: "Research Assistant",
+    team: { "Principal Investigator": "Dr. David Kirsh" },
+    cover: "ctrl_save_devin.png",
+    images: [],
+    description: [
+  "An interdisciplinary research project led by Dr. David Kirsh at UC San Diego, using virtual reality to study how architectural environments and multisensory design affect psychological and physiological stress, and whether natural materials like wood support recovery.",
+  "As Research Assistant, I reviewed literature across architecture, environmental psychology, neuroscience, and biophilic design to inform the experimental framework, researching stress biomarkers, environmental variables, and 3D assets for immersive VR testing rooms. This culminated in a handbook synthesizing 150+ publications, which critically evaluates past study methods and translates their gaps into criteria for more rigorous VR experiments."
+]
+  },
 ];
 /* ================================================= */
 
